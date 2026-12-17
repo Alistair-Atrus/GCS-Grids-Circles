@@ -6,6 +6,8 @@ Build GCS grids and magick circles from collapse keys — glyphs, letters, and n
 
 **Support these tools:** [ko-fi.com/alistairatrus11](https://ko-fi.com/alistairatrus11) — donations help keep the tools running.
 
+**Discord:** [Join the Order of the Chrysalis on Discord](https://discord.gg/JshTph47a3)
+
 ## What it does
 
 - Enochian-style grids and magick circles filled from collapse keys, with a dynamic cell count depending on how many glyphs you input
